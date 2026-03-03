@@ -1,0 +1,228 @@
+
+ .work-sans-font {
+  font-family: "Work Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.navbar , .nav-links {
+    display: flex;
+}
+.nav-items{
+  list-style: none;
+  margin-right: 30px;
+  font: bold;  
+}
+.text-gray{
+    color: #424242;
+  }
+  .text-light-gray{
+    color: #727272;
+  }
+ .nav-link{
+    text-decoration: none;
+    font-weight: 500px;
+}
+.navbar{
+    justify-content:space-between ;
+    align-items: center;
+}
+.bg-light{
+    background-color: rgb(255, 144, 14, 0.1);
+}
+.navbar , .banner{
+    max-width: 1536px;
+    margin: 0 180px;
+}
+.brand{
+    font-weight: bold;
+    font-size: 3rem;
+}
+.banner-content{
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    
+}
+.banner-title{
+    font-weight: 700px;
+    font-size: 3.8rem;
+}
+.btn-primary{
+   background-color: #FF900E; 
+   color: white;
+   padding: 20px 25px;
+   font-size: 1.25rem;
+   font-weight: 600;
+   border-radius: 8px;
+margin-bottom: 50px;
+border: none;
+}
+
+.display-flex {
+    display: flex;
+}
+
+.banner {
+  display: flex;
+  flex-direction: row;       
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;           
+}
+
+.banner img {
+  width: 85%;                /* desktop default */
+  height: auto;
+  display: block;
+  margin: 20px auto;         /* centered, no huge fixed margins */
+  padding: 0;
+  object-fit: contain;
+}
+
+
+main{
+    max-width: 1383px;
+    margin: 0 auto;
+}
+.teams {
+    display: flex;
+    align-items: center;
+}
+.team-image-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+main > section{
+    margin-top: 130px;
+}
+.our-features{
+    max-width: 530px;
+}
+.section-title{
+    font-size: 2.8rem;
+    font-weight: 700;
+}
+#quick-list{
+    font-weight: 600;
+}
+.text-primary{
+    color: darkgreen;
+}
+.fact-card{
+    border: 2px solid lightseagreen;
+    width: 240px;
+    height: 240px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.fact-number{
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+.fact-description{
+    max-width: 540px;
+}
+.features{
+    gap: 140px;
+}
+.fact-name{
+font-size: 1.25rem;
+font-weight: 600;
+margin-top: 10px;
+color: #727272;
+}.feature-card{
+     padding: 30px;
+    box-shadow:0 4px 30px 0 rgba(0, 0, 0,0.06) ;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.feature-card .feature-title{
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-bottom: 0px;
+    margin-top: 0px;
+   
+}
+#badge{
+    padding: 45px 42px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-left: -100px;
+    margin-top: -100px;
+}
+#year{
+    font-size: 4rem;
+    font-weight: 700;
+}
+.featured-architect img{
+    width: 100%;
+}
+#feature-section-title{
+border-left: 5px solid lightseagreen;
+padding-left: 20px;
+}
+.facts-container{
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+}
+.sponsor-info{
+    max-width: 540px;
+    margin: 50px auto;
+    text-align: center;
+}
+.sponsor-companies{
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+.last-page{
+    background-color:#FFF4E7;
+    max-width: 1440px;
+    height: 70px;
+    text-align: center;
+    margin: 130px 240px 216px 240px;
+}
+.last-page p{
+    padding-top: 20px;
+}
+@media screen and (max-width:576px){
+    .navbar, .nav-links, .teams, .features{
+        flex-direction: column;
+    }
+    .nav-links{
+        gap: 10px;
+    }
+    .team-image-container, .facts-container{
+        grid-template-columns: repeat(1, 1fr);
+    }
+    .facts-container{
+       justify-items: center; 
+    }
+.sponsor-companies{
+grid-template-columns: repeat(1,1fr);
+gap: 40px;
+justify-items: center;
+} 
+#badge{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.last-page{
+    width: 100%;
+    margin: 0;
+    margin-top: 20px;
+}
+
+.banner img{
+    display: none;
+}
+
+
+
+
+}
